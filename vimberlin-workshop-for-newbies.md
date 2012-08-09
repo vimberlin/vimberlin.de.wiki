@@ -15,6 +15,7 @@
 # Other topics:
 
 - See `help usr_toc.txt`
+- Vimrc
 - Move around 
 - Making changes 
 - Deleting, Insert 
