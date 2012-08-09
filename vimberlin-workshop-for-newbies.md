@@ -16,3 +16,7 @@
 - making changes 
 - deleting, insert 
 - buffers 
+
+
+# End:
+- What would you would like to learn until our next meetup?
