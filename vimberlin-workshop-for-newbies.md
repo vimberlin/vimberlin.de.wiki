@@ -25,3 +25,9 @@
 
 - What would you would like to learn until our next meetup?
 - Use a hashtag for twitter feedback. Even just #vimberlin
+
+# Sources
+
+- http://www.vim.org/
+- http://www.openvim.com/tutorial.html - like vimtutor it's only interactive
+- IRC: Freenode #vim
