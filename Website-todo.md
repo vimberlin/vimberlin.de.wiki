@@ -1,7 +1,6 @@
 - add recap of fourth meetup
-- linking authors of blog-posts (mainly Gregor and Matthias)
-- add disqs links
-- rework Rakefile (check out just my homepage)
+- linking authors of blog-posts (mainly Gregor and Matthias) - put names and authors into a partial
+- rework Rakefile (see my homepage)
 
 
 # Done
