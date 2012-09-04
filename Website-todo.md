@@ -1,6 +1,8 @@
 - add recap of fourth meetup
 - linking authors of blog-posts (mainly Gregor and Matthias) - put names and authors into a partial
 - rework Rakefile (see my homepage)
+- get rid of twitter bootstrap
+- add credits to zachholman for the basic layout
 
 
 # Done
