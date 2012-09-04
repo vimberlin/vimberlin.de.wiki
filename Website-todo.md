@@ -1,4 +1,5 @@
-- add google analytics fro tracking
+- add RSS-Feed link
+- add google analytics for tracking
 - add recap of fourth meetup
 - linking authors of blog-posts (mainly Gregor and Matthias)
 - add disqs links
