@@ -1,0 +1,4 @@
+- add irc channel vimberlin on freenode
+- add googl analytics fro tracking
+- linking authors of blog-posts (mainly Gregor and Matthias)
+- add disqs links
