@@ -21,10 +21,17 @@
 - Deleting, Insert 
 - Buffers 
 
+
 # End:
 
 - What would you would like to learn until our next meetup?
 - Use a hashtag for twitter feedback. Even just #vimberlin
+
+
+# Retro
+- LAUNCHO/CO pdf are great for newbies
+- best for new persons to Vim is to take notes of the topics
+
 
 # Sources
 
