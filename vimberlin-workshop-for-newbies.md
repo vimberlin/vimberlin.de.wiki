@@ -30,4 +30,4 @@
 
 - http://www.vim.org/
 - http://www.openvim.com/tutorial.html - like vimtutor it's only interactive
-- IRC: Freenode #vim
+- IRC: Freenode #vimberlin
