@@ -1,6 +1,7 @@
 # Find a place
-- [x] <http://co-up.de/contact.html>
-- [ ] 
+- contacted
+  - [ x ] <http://co-up.de/contact.html>
+  - [ x ] <http://www.thoughtworks.com/locations/berlin> 
 
 
 
