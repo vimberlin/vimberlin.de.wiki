@@ -11,3 +11,9 @@
 - [ ] Mailchimp
 - [ ] twitter
 - [ ] vimberlin site
+
+
+# Projects
+- [@wikimatze](https://twitter.com/wikimatze)
+  - Get [mutt](http://www.mutt.org/) up and running
+  - write a [rails-vim](https://github.com/tpope/vim-rails) plugin for [Padrino](http://www.padrinorb.com/)
