@@ -1,7 +1,7 @@
 # Find a place
-- contacted
-  - [ x ] <http://co-up.de/contact.html>
-  - [ x ] <http://www.thoughtworks.com/locations/berlin> 
+## Contacted
+- [ x ] <http://co-up.de/contact.html>
+- [ x ] <http://www.thoughtworks.com/locations/berlin> 
 
 
 
