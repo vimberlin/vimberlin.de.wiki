@@ -52,7 +52,7 @@ together!
 - [@wikimatze](https://twitter.com/wikimatze)
   - write a [rails-vim](https://github.com/tpope/vim-rails) plugin for [Padrino](http://www.padrinorb.com/)
 
-
+- Tim on Vim w/ Zim (and more wiki-like stuff) // @tqmz
 
 # Related Topics
 
