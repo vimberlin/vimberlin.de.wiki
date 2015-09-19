@@ -6,7 +6,7 @@
 
 # Text
 
-It's a two day [Hackathon](https://en.wikipedia.org/wiki/Hackathon "Hackathon") at the [thoughtworks office in Berlin](http://www.thoughtworks.com/locations/berlin "thoughtworks office in Berlin") on the 10th - 11th October about [Vim](http://www.vim.org/ "Vim"). We will spend the whole weekend around Vim: Efficient usage, configuration, talking about your `vimrc`, development of own plugins
+It's a two day [Hackathon](https://en.wikipedia.org/wiki/Hackathon "Hackathon") at the [thoughtworks office in Berlin](http://www.thoughtworks.com/locations/berlin "thoughtworks office in Berlin") on the 10th - 11th October about [Vim](http://www.vim.org/ "Vim"). We will spend the whole weekend around Vim: Efficient usage, configuration, talking about your `vimrc`, development of own plugins.
 
 
 Everybody can come to this event and work on their projects, you can jump in right to other people projects and help them.
