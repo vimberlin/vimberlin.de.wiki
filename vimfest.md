@@ -1,41 +1,66 @@
-# Find a place
-- Contacted
-  - [x] <http://co-up.de/contact.html>
-  - [x] <http://www.thoughtworks.com/locations/berlin>
-  - [x] <https://launchco.com/>
+# Vimfest Berlin
 
-# Text
+Vimfest Berlin 2015 is the first community-driven [Vim] [Hackathon], happening
+the weekend of 10 – 11 October at [ThoughtWorks] in Berlin, organized by the
+[Vim Berlin] user group and Vim enthusiasts from other cities.
 
-It's a two day [Hackathon](https://en.wikipedia.org/wiki/Hackathon "Hackathon") at the [thoughtworks office in Berlin](http://www.thoughtworks.com/locations/berlin "thoughtworks office in Berlin") on the 10th - 11th October about [Vim](http://www.vim.org/ "Vim"). We will spend the whole weekend around Vim: Efficient usage, configuration, talking about your `vimrc`, development of own plugins.
+We will spend the whole weekend on topics around the popular editor, such as:
+efficient ways of writing with Vim. Setting up `.vimrc`. Using plugins that
+rock, and writing plugins that rock. And also: other useful tools with vim
+keybindings, like `mutt` or `newsbeuter`. What ever you're interested in:
+Vimfest Berlin is an open space, everything is up to you!
 
+So don't hesitate, and save the date: **10 – 11 October** in Berlin: Be with us
+and join the very first Vimfest – try, learn and talk about the editor we all
+love.
 
-Everybody can come to this event and work on their projects, you can jump in right to other people projects and help them.
+Ain't enough? Wait, there's more.
 
+Berlin is a great place that has a lot to offer. Once having many Vim lovers
+and interested people united at one place, we'll use the opportunity and,
+guided by our locals, go find some of the most interesting buffers of Berlin
+and celebrate Vim a bit at Saturday night.
+
+-- Matthias Günther and Tim Quellmalz
+
+[Hackathon]: <https://en.wikipedia.org/wiki/Hackathon>
+[ThoughtWorks]: <http://www.thoughtworks.com/locations/berlin>
+[Vim Berlin]: <http://vimberlin.de>
+[Vim]: <http://www.vim.org/>
+
+## Venue
+
+We got a confirmation from [ThoughtWorks] and are happy to announce they'll
+host our weekend for _free_!
+
+_TODO: Map / Arrival_
+
+Venues for Saturday night to be announced. Watch [@vimberlin] for updates.
+
+[@vimberlin]: <http://twitter.com/vimberlin>
+
+## Schedule
 
 Here is the rough agenda:
 
-- present the projects to work on
-- jump into the projects
-- present your learnings and results
+- present the projects to work on,
+- jump into the projects,
+- present learnings and results.
 
+There is enough time to chat, relax in the garden and socialize with other
+people. We will have drinks, wifi, a beamer - you can bring our own food there
+(there is a small cuisine), restaurants are around the corner.
 
-There is enough time to chat, relax in the garden  and socialize with other people. We will have drinks, wifi, a beamer - you can  bring our own food there (there is a small cuisine), restaurants are around the corner.
-
-
-The best way to get things done is to sit together and work on things with a limited amount of time. No time pressure
-or will to reach a goal - explore and try out new things. Let's have a great time together! Let's have a great time
+The best way to get things done is to sit together and work on things with a
+limited amount of time. No time pressure or will to reach a goal - explore and
+try out new things. Let's have a great time together! Let's have a great time
 together!
 
+## Sessions
 
-# Announcement on different platforms
-- [ ] Mailing List
-- [ ] Mailchimp
-- [ ] twitter
-- [ ] vimberlin site
+### Vim
 
-
-
-# Possible Sessions
+Ideas for Vim sessions so far:
 
 - Vim for Newbies
 
@@ -50,14 +75,30 @@ together!
   their setups
 
 - [@wikimatze](https://twitter.com/wikimatze)
-  - write a [rails-vim](https://github.com/tpope/vim-rails) plugin for [Padrino](http://www.padrinorb.com/)
+  - write a [rails-vim](https://github.com/tpope/vim-rails) plugin for
+    [Padrino](http://www.padrinorb.com/)
 
 - [@tqmz](https://github.com/tqmz)
-  - Tim on [Vim](http://www.vim.org/) w/ [Zim](http://www.zim-wiki.org/) (and more wiki-like stuff) 
+  - Tim on [Vim](http://www.vim.org/) w/ [Zim](http://www.zim-wiki.org/) (and
+    more wiki-like stuff) 
 
-# Related Topics
+### w/ Vim Keybindings
 
 - [@wikimatze](https://twitter.com/wikimatze)
   - Get [mutt](http://www.mutt.org/) up and running
-- newsbeuter
+- [@tqmz](https://github.com/tqmz)
+    - newsbeuter
 - vimperator & co.
+
+## Contribute
+
+Want to contribute to making Vimfest Berlin a great event?
+
+Add your own topics here, and see [vimfest-org](https://github.com/vimberlin/vimberlin.de/wiki/vimfest-org) for the
+organizational aspects.
+
+## Contact
+
+- Mail: vimberlin / gmail
+- IRC: Freenode `#vimberlin`
+- Twitter: [@vimberlin]
