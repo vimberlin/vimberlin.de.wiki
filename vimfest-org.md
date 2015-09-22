@@ -4,7 +4,7 @@
 
 - [ ] Vimberlin Mailing List
 - [ ] Vimberlin Mailchimp
-- [ ] Vimberlin Twitter
+- [x] Vimberlin Twitter
 - [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
     - [ ] Berlin
