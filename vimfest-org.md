@@ -5,7 +5,7 @@
 - [ ] Vimberlin Mailing List
 - [ ] Vimberlin Mailchimp
 - [ ] Vimberlin Twitter
-- [ ] Vimberlin Site
+- [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
     - [ ] Berlin
     - [ ] Leipzig
