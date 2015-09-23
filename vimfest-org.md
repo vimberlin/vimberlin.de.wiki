@@ -3,7 +3,7 @@
 ## Announcements on different platforms
 
 - [ ] Vimberlin Mailing List
-- [ ] Vimberlin Mailchimp
+- [x] Vimberlin Mailchimp
 - [x] Vimberlin Twitter
 - [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
