@@ -7,7 +7,11 @@
 - [x] Vimberlin Twitter
 - [x] Vimberlin Site
 - [ ] Programming Language Usergroups (Python, Ruby, PHP, Javascript etc.)
-    - [ ] Berlin
+    - [x] Berlin
+      - [x] ruby
+      - [x] python
+      - [x] JavaScript
+      - [x] PHP
     - [ ] Leipzig
     - [ ] ...
 - [ ] Hackerspaces
