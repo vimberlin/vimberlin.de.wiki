@@ -2,7 +2,7 @@
 
 ## Announcements on different platforms
 
-- [ ] Vimberlin Mailing List
+- [x] Vimberlin Mailing List
 - [x] Vimberlin Mailchimp
 - [x] Vimberlin Twitter
 - [x] Vimberlin Site
