@@ -77,6 +77,7 @@ Ideas for Vim sessions so far:
 - [@wikimatze](https://twitter.com/wikimatze)
   - write a [rails-vim](https://github.com/tpope/vim-rails) plugin for
     [Padrino](http://www.padrinorb.com/)
+  - [vimfx](https://addons.mozilla.org/en-US/firefox/addon/vimfx/) better than vimperator?
 
 - [@tqmz](https://github.com/tqmz)
   - Tim on [Vim](http://www.vim.org/) w/ [Zim](http://www.zim-wiki.org/) (and
