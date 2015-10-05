@@ -81,7 +81,10 @@ Ideas for Vim sessions so far:
 
 - [@tqmz](https://github.com/tqmz)
   - Tim on [Vim](http://www.vim.org/) w/ [Zim](http://www.zim-wiki.org/) (and
-    more wiki-like stuff) 
+    more wiki-like stuff)
+
+- [@koehr](https://github.com/nkoehring)
+  - [Vim](http://www.vim.org/) + [todo.txt](http://todotxt.com) + ? = Profit!
 
 ### w/ Vim Keybindings
 
