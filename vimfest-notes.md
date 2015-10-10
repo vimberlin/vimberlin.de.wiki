@@ -1,6 +1,7 @@
 
 # Vimfest: Notes
 
+- weiter Notizen unter https://events.titanpad.com/63
 ## tmux
 - tmux statusline anpassen
 - tmux-vim-navigator
