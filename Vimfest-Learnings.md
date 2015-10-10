@@ -1,0 +1,2 @@
+- find a place in forehead for lunch
+- Verlängerungsschnurren mitbringen
