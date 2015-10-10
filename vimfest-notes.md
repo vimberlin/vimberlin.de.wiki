@@ -2,6 +2,10 @@
 # Vimfest: Notes
 
 
+## Desktop-Manager 
+
+- [herbstluftwm](http://www.herbstluftwm.org/)
+
 ## Vim: Writing
 
 * [Text Objects](http://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/)
