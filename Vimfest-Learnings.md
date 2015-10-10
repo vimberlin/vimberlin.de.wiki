@@ -1,2 +1,4 @@
 - find a place in forehead for lunch
 - Verlängerungsschnurren mitbringen
+- Zeit vergeht sehr schnell (liegt bestimmt daran, dass man sehr viel lernt)
+- eine gute Location für Abends zum Bier trinken finden
