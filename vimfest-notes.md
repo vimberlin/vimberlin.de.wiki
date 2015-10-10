@@ -1,6 +1,10 @@
 
 # Vimfest: Notes
 
+## tmux
+- tmux statusline anpassen
+- tmux-vim-navigator
+- vmux
 
 ## Desktop-Manager 
 
