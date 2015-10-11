@@ -17,4 +17,9 @@
 - Dynamische Topics und Beamer hat gut geklappt
 - Sachen stärker am Beamer präsentieren und die Leute fragen, ob sie damit gucken sollen
 - Location sehr gut (thoughtworks und Bram für den Eintrag)
-
+- Orga-Team: Max, Til, Matthias
+- Vorträge: Chemnitzer Linux-Tage (
+  - Til
+  - Matthias
+  - Themen sammeln => vielleicht finden sich dann noch weitere Leute, die einen Vortrag halten wollen)
+- Vorher alle Namen, twitter und e-mail addressen sammeln, damit ich die Leute im Vorfeld erreichen kann, wenn es Probleme gibt!
