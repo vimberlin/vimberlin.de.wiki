@@ -1,2 +1,11 @@
-# blacklane
-- https://blacklane.com and the location http://www.rug-b.de/locations/blacklane
+- http://www.kaeuferportal.de/
+- https://votum.de/
+- https://blacklane.com/en
+- https://www.innoq.com/de/
+- https://www.adjust.com/
+- http://bitcrowd.net/
+- http://cognita.ch/de/
+- https://crealytics.com/
+- http://www.rug-b.de/locations/dawanda
+- http://www.edenspiekermann.com/
+- http://www.hitfoxgroup.com/
