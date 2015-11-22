@@ -9,3 +9,8 @@
 - http://www.rug-b.de/locations/dawanda
 - http://www.edenspiekermann.com/
 - http://www.hitfoxgroup.com/
+- https://soundcloud.com/
+- https://test.io/de/
+- http://trifork.com/
+- http://www.wimdu.de/
+- https://www.wooga.com/
