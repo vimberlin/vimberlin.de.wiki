@@ -1,5 +1,4 @@
 - http://www.kaeuferportal.de/
-- https://votum.de/
 - https://blacklane.com/en
 - https://www.innoq.com/de/
 - https://www.adjust.com/
@@ -14,3 +13,9 @@
 - http://trifork.com/
 - http://www.wimdu.de/
 - https://www.wooga.com/
+
+- https://www.itembase.com/
+
+
+# Bereits angefragt
+- https://votum.de/
