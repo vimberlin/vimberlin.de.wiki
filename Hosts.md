@@ -1,3 +1,5 @@
+# Possible Hosts
+
 - https://www.in-berlin.de/kontakt/
 - http://www.kaeuferportal.de/
 - https://blacklane.com/en
@@ -17,5 +19,6 @@
 - https://www.itembase.com/
 
 
-# Bereits angefragt
+# Already requested
+
 - https://votum.de/
