@@ -1,6 +1,0 @@
-- Tags for ruby (module, problems with tags)
-- Why switching from Textmate to Vim (10 Reason, 1 reason at the end) ~ 10 minutes (Luca)
-- Nano vs. Vim (Sven)
-- talk about "Mute" - Mail plugin using it for all the stuff you need to be done
-- a Vim and tmux (How to work this together)
-- The power of Macros - they will blow your mind (Luca)
